@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EQ오락실 | EQ Arcade</title>
-    <meta name="description" content="심사품질 AI센터가 만든 즐거운 오락실. 대전 격투, 특허심사 퍼즐, 전략 시뮬레이션 등 9개 게임을 카드로 골라 플레이하세요.">
+    <meta name="description" content="심사품질 AI센터가 만든 즐거운 오락실. 대전 격투, 특허심사 퍼즐, 일본어 회화 등 11개 게임을 카드로 골라 플레이하세요.">
     <meta name="theme-color" content="#f8f7ff">
     <meta name="color-scheme" content="light dark">
     <script>
@@ -40,7 +40,7 @@
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="EQ오락실 | EQ Arcade">
-    <meta property="og:description" content="심사품질 AI센터의 오락실. 대전 격투, 특허심사 퍼즐, 전략 시뮬레이션 등 9개 게임을 한 곳에서 즐겨보세요.">
+    <meta property="og:description" content="심사품질 AI센터의 오락실. 대전 격투, 특허심사 퍼즐, 일본어 회화 등 11개 게임을 한 곳에서 즐겨보세요.">
     <meta property="og:image" content="PGlogo.jpg">
     <meta property="og:url" content="https://enter.moip.ai.kr">
     <meta name="twitter:card" content="summary_large_image">
@@ -602,6 +602,42 @@
             text-shadow: 0 0 12px rgba(255, 61, 154, 0.4);
         }
 
+        .game-card-shell {
+            position: relative;
+            min-width: 0;
+        }
+        .game-card-shell .game-card:hover { transform: none; }
+        .game-card-shell .game-cta {
+            min-height: 36px;
+            padding-inline-end: 5.9rem;
+        }
+        .game-repo {
+            position: absolute;
+            inset-inline-end: calc(1.15rem + 1px);
+            bottom: calc(1.25rem + 1px);
+            z-index: 1;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            min-height: 36px;
+            padding: 0 0.65rem;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--control-surface);
+            color: var(--text);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .game-repo:hover {
+            border-color: var(--cyan);
+            background: var(--control-hover);
+        }
+        .game-repo:focus-visible {
+            outline: 3px solid var(--focus);
+            outline-offset: 2px;
+        }
+
         /* Game lineup and random pick */
         #games-title {
             display: flex;
@@ -962,50 +998,99 @@
 
         <noscript>
             <div class="game-grid" style="margin-top:1rem;">
-                <a class="game-card" href="battles/index.html" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-gold">
-                        <span class="badge badge-live">운영 중</span>
-                        <div class="thumb-fallback"><span class="fb-title">배틀최강전</span></div>
-                    </div>
-                    <div class="game-body"><h3>배틀최강전</h3><p>15인의 개성 넘치는 파이터가 펼치는 대전 격투 게임</p></div>
-                </a>
-                <a class="game-card" href="exam_striker/index.html" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-cyan">
-                        <span class="badge badge-live">운영 중</span>
-                        <div class="thumb-fallback"><span class="fb-title">심사기준 스트라이커</span></div>
-                    </div>
-                    <div class="game-body"><h3>심사기준 스트라이커</h3><p>심사기준 OX 퀴즈를 때려잡는 지식 슈팅 게임</p></div>
-                </a>
-                <a class="game-card" href="https://game-skills.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-cyan">
-                        <img class="thumb-img" src="img_game/skill-core.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                    </div>
-                    <div class="game-body"><h3>마리의 SKILL CORE: 데이터 방어전</h3><p>마리와 함께 7개 작전 구역의 데이터 게이트를 돌파하며 AI 품질진단의 구조를 배워보세요.</p></div>
-                </a>
-                <a class="game-card" href="https://game-pe-vs.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-cyan">
-                        <img class="thumb-img" src="img_game/rejection-legion.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                    </div>
-                    <div class="game-body"><h3>심사관 VS 거절이유 군단</h3><p>심사관을 선택하고 몰려오는 오류의 군단에 맞서 심사품질을 지키세요.</p></div>
-                </a>
-                <a class="game-card" href="https://game-pe-puzzle.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-cyan">
-                        <img class="thumb-img" src="img_game/claim-match.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                    </div>
-                    <div class="game-body"><h3>Claim Match: 청구항 퍼즐</h3><p>같은 타일을 세 개 이상 맞춰 4개 월드와 40개 스테이지를 모험하세요.</p></div>
-                </a>
-                <a class="game-card" href="https://game-cafebara.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-gold">
-                        <img class="thumb-img" src="img_game/cafe-bara.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                    </div>
-                    <div class="game-body"><h3>Cafe BARA: 작은 카페의 하루</h3><p>카피바라 바라와 함께 커피와 디저트를 만들어 손님에게 내고, 새로운 메뉴를 열어보세요.</p></div>
-                </a>
-                <a class="game-card" href="https://game-cafebara-danaka.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
-                    <div class="game-thumb thumb-cyan">
-                        <img class="thumb-img" src="img_game/cafe-bara-danaka.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                    </div>
-                    <div class="game-body"><h3>카페바라-다낚아!</h3><p>바라와 함께 세계 8곳의 낚시터를 여행하며 33종 어류 도감을 채워보세요.</p></div>
-                </a>
+                <div class="game-card-shell">
+                    <a class="game-card" href="battles/index.html" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-gold">
+                            <span class="badge badge-live">운영 중</span>
+                            <div class="thumb-fallback"><span class="fb-title">배틀최강전</span></div>
+                        </div>
+                        <div class="game-body">
+                            <h3>배틀최강전</h3><p>15인의 개성 넘치는 파이터가 펼치는 대전 격투 게임</p>
+                            <div class="game-cta">코인 넣고 시작 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/enter/tree/main/battles" target="_blank" rel="noopener noreferrer"
+                       aria-label="배틀최강전 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="exam_striker/index.html" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <span class="badge badge-live">운영 중</span>
+                            <div class="thumb-fallback"><span class="fb-title">심사기준 스트라이커</span></div>
+                        </div>
+                        <div class="game-body">
+                            <h3>심사기준 스트라이커</h3><p>심사기준 OX 퀴즈를 때려잡는 지식 슈팅 게임</p>
+                            <div class="game-cta">코인 넣고 시작 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/enter/tree/main/exam_striker" target="_blank" rel="noopener noreferrer"
+                       aria-label="심사기준 스트라이커 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://game-skills.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <img class="thumb-img" src="img_game/skill-core.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <h3>마리의 SKILL CORE: 데이터 방어전</h3><p>마리와 함께 7개 작전 구역의 데이터 게이트를 돌파하며 AI 품질진단의 구조를 배워보세요.</p>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Game_EQ_Skill" target="_blank" rel="noopener noreferrer"
+                       aria-label="마리의 SKILL CORE: 데이터 방어전 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://game-pe-vs.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <img class="thumb-img" src="img_game/rejection-legion.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <h3>심사관 VS 거절이유 군단</h3><p>심사관을 선택하고 몰려오는 오류의 군단에 맞서 심사품질을 지키세요.</p>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Game_Patent_Examiner_VS" target="_blank" rel="noopener noreferrer"
+                       aria-label="심사관 VS 거절이유 군단 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://game-pe-puzzle.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <img class="thumb-img" src="img_game/claim-match.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <h3>Claim Match: 청구항 퍼즐</h3><p>같은 타일을 세 개 이상 맞춰 4개 월드와 40개 스테이지를 모험하세요.</p>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Game-Pe-Puzzle." target="_blank" rel="noopener noreferrer"
+                       aria-label="Claim Match: 청구항 퍼즐 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://game-cafebara.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-gold">
+                            <img class="thumb-img" src="img_game/cafe-bara.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <h3>Cafe BARA: 작은 카페의 하루</h3><p>카피바라 바라와 함께 커피와 디저트를 만들어 손님에게 내고, 새로운 메뉴를 열어보세요.</p>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Cafe_BARA_Tycoon" target="_blank" rel="noopener noreferrer"
+                       aria-label="Cafe BARA: 작은 카페의 하루 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://game-cafebara-danaka.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <img class="thumb-img" src="img_game/cafe-bara-danaka.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <h3>카페바라-다낚아!</h3><p>바라와 함께 세계 8곳의 낚시터를 여행하며 33종 어류 도감을 채워보세요.</p>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Cafe_BARA_Danaka" target="_blank" rel="noopener noreferrer"
+                       aria-label="카페바라-다낚아! GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
                 <a class="game-card" href="https://game-ink-fist.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
                     <div class="game-thumb thumb-gold">
                         <img class="thumb-img" src="img_game/ink-fist.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
@@ -1023,6 +1108,40 @@
                         <div class="game-meta"><span class="chip">전략 시뮬레이션</span><span class="chip">싱글플레이</span></div>
                     </div>
                 </a>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://suda.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-gold">
+                            <span class="badge badge-new">신규</span>
+                            <img class="thumb-img" src="img_game/suda-craft.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <div class="en">SUDA CRAFT</div>
+                            <h3>수다 크래프트</h3>
+                            <p>주먹 대신 말풍선이 날아오는 3D 먹선 격투. 네 가지 수다 유파로 12개 관문에 도전하세요.</p>
+                            <div class="game-meta"><span class="chip">3D 격투</span><span class="chip">싱글플레이</span></div>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Game_Suda_Craft" target="_blank" rel="noopener noreferrer"
+                       aria-label="수다 크래프트 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+                <div class="game-card-shell">
+                    <a class="game-card" href="https://serena-nihongo.moip.ai.kr/" target="_blank" rel="noopener noreferrer">
+                        <div class="game-thumb thumb-cyan">
+                            <span class="badge badge-new">신규</span>
+                            <img class="thumb-img" src="img_game/serena-nihongo.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="game-body">
+                            <div class="en">SERENA NIHONGO ARCADE</div>
+                            <h3>세레나의 일본어 회화 어드벤쳐</h3>
+                            <p>공항, 전철, 카페 등 9개 장소를 여행하며 118개 대화 상황에서 일본어를 듣고 답해 보세요.</p>
+                            <div class="game-meta"><span class="chip">일본어 학습</span><span class="chip">듣기·회화</span></div>
+                            <div class="game-cta">게임 바로가기 →</div>
+                        </div>
+                    </a>
+                    <a class="game-repo" href="https://github.com/teamprotofelix/Serena_Nihongo_Arcade" target="_blank" rel="noopener noreferrer"
+                       aria-label="세레나의 일본어 회화 어드벤쳐 GitHub 소스 (새 탭)"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
             </div>
         </noscript>
     </section>
@@ -1138,6 +1257,7 @@
                 {
                     id: 'battles',
                     href: 'battles/index.html',
+                    repo: 'https://github.com/teamprotofelix/enter/tree/main/battles',
                     // 이미지생성프롬프트.txt 참고 — 생성된 카드 이미지(battlecard.jpg)가 있으면
                     // CSS 콜라주 대신 자동으로 표시됩니다. 없어도 사이트는 정상 동작합니다.
                     img: 'battlecard.jpg',
@@ -1161,6 +1281,7 @@
                 {
                     id: 'striker',
                     href: 'exam_striker/index.html',
+                    repo: 'https://github.com/teamprotofelix/enter/tree/main/exam_striker',
                     // 이미지생성프롬프트.txt 참고 — 생성된 카드 이미지(strikercard.jpg)가 있으면 자동 표시
                     img: 'strikercard.jpg',
                     badge: 'live',
@@ -1183,6 +1304,7 @@
                 {
                     id: 'skill-core',
                     href: 'https://game-skills.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Game_EQ_Skill',
                     img: 'img_game/skill-core.webp',
                     badge: 'new',
                     badgeKo: '신규',
@@ -1198,6 +1320,7 @@
                 {
                     id: 'rejection-legion',
                     href: 'https://game-pe-vs.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Game_Patent_Examiner_VS',
                     img: 'img_game/rejection-legion.webp',
                     badge: 'new',
                     badgeKo: '신규',
@@ -1213,6 +1336,7 @@
                 {
                     id: 'claim-match',
                     href: 'https://game-pe-puzzle.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Game-Pe-Puzzle.',
                     img: 'img_game/claim-match.webp',
                     badge: 'new',
                     badgeKo: '신규',
@@ -1228,6 +1352,7 @@
                 {
                     id: 'cafe-bara',
                     href: 'https://game-cafebara.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Cafe_BARA_Tycoon',
                     img: 'img_game/cafe-bara.webp',
                     badge: 'new',
                     badgeKo: '신규',
@@ -1243,6 +1368,7 @@
                 {
                     id: 'cafe-bara-danaka',
                     href: 'https://game-cafebara-danaka.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Cafe_BARA_Danaka',
                     img: 'img_game/cafe-bara-danaka.webp',
                     badge: 'new',
                     badgeKo: '신규',
@@ -1286,6 +1412,40 @@
                     chipsKo: ['전략 시뮬레이션', '싱글플레이'],
                     chipsEn: ['Strategy simulation', 'Single-player'],
                     thumbClass: 'thumb-gold'
+                },
+                {
+                    id: 'suda-craft',
+                    href: 'https://suda.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Game_Suda_Craft',
+                    img: 'img_game/suda-craft.webp',
+                    badge: 'new',
+                    badgeKo: '신규',
+                    badgeEn: 'New',
+                    titleKo: '수다 크래프트',
+                    titleEn: 'Suda Craft',
+                    enLabel: 'SUDA CRAFT',
+                    descKo: '주먹 대신 말풍선이 날아오는 3D 먹선 격투. 네 가지 수다 유파로 12개 관문에 도전하세요.',
+                    descEn: 'Words fly in this 3D ink-brush fighter. Master four chatter styles and take on twelve challengers.',
+                    chipsKo: ['3D 격투', '싱글플레이'],
+                    chipsEn: ['3D fighting', 'Single-player'],
+                    thumbClass: 'thumb-gold'
+                },
+                {
+                    id: 'serena-nihongo',
+                    href: 'https://serena-nihongo.moip.ai.kr/',
+                    repo: 'https://github.com/teamprotofelix/Serena_Nihongo_Arcade',
+                    img: 'img_game/serena-nihongo.webp',
+                    badge: 'new',
+                    badgeKo: '신규',
+                    badgeEn: 'New',
+                    titleKo: '세레나의 일본어 회화 어드벤쳐',
+                    titleEn: 'Serena’s Japanese Conversation Adventure',
+                    enLabel: 'SERENA NIHONGO ARCADE',
+                    descKo: '공항, 전철, 카페 등 9개 장소를 여행하며 118개 대화 상황에서 일본어를 듣고 답해 보세요.',
+                    descEn: 'Explore nine settings, from airports and trains to cafés, and practice listening and replying in 118 Japanese conversations.',
+                    chipsKo: ['일본어 학습', '듣기·회화'],
+                    chipsEn: ['Learn Japanese', 'Listening & conversation'],
+                    thumbClass: 'thumb-cyan'
                 }
             ];
 
@@ -1337,6 +1497,8 @@
                 const externalGo = lang === 'en' ? 'PLAY GAME' : '게임 바로가기';
                 const opens = lang === 'en' ? ' (opens in new tab)' : ' (새 탭)';
 
+                const repoLabel = lang === 'en' ? ' GitHub source' : ' GitHub 소스';
+
                 const cardsHtml = GAMES.map(function (g) {
                     const external = g.href.startsWith('https://');
                     const go = external ? externalGo : arcadeGo;
@@ -1347,7 +1509,7 @@
                     const chipsHtml = g[chips].map(function (c) {
                         return '<span class="chip">' + escapeHtml(c) + '</span>';
                     }).join('');
-                    return (
+                    const card = (
                         '<a class="game-card" href="' + g.href + '" target="_blank" rel="noopener noreferrer"' +
                         ' data-game-id="' + g.id + '" aria-label="' + escapeHtml(g[title]) + ' · ' + escapeHtml(g[badge]) + escapeHtml(opens) + '">' +
                         '<div class="game-thumb ' + g.thumbClass + '">' +
@@ -1367,6 +1529,11 @@
                         '<div class="game-cta"><i class="fas ' + icon + '" aria-hidden="true"></i> ' + go + ' →</div>' +
                         '</div></a>'
                     );
+                    if (!g.repo) return card;
+                    return '<div class="game-card-shell">' + card +
+                        '<a class="game-repo" href="' + escapeHtml(g.repo) + '" target="_blank" rel="noopener noreferrer"' +
+                        ' aria-label="' + escapeHtml(g[title] + repoLabel + opens) + '">' +
+                        '<i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>';
                 }).join('');
 
                 grid.innerHTML = cardsHtml;
